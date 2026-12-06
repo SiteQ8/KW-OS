@@ -2,14 +2,14 @@
 
 <p align="center">
   <a href="https://siteq8.github.io/KW-OS"><img src="https://img.shields.io/badge/🚀-Live_Directory-2563eb?style=flat-square" alt="Live"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/Projects-269-2563eb?style=flat-square" alt="Projects"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/Contributors-177-0891b2?style=flat-square" alt="Contributors"/></a>
+  <a href="#"><img src="https://img.shields.io/badge/Projects-260-2563eb?style=flat-square" alt="Projects"/></a>
+  <a href="#"><img src="https://img.shields.io/badge/Contributors-170-0891b2?style=flat-square" alt="Contributors"/></a>
   <a href="#"><img src="https://img.shields.io/badge/Categories-12-7c3aed?style=flat-square" alt="Categories"/></a>
   <a href="#"><img src="https://img.shields.io/badge/Kuwait%20🇰🇼-Open_Source-ce1126?style=flat-square" alt="Kuwait"/></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-gold?style=flat-square" alt="License"/></a>
 </p>
 
-A directory of **269 open-source projects** by **177 developers** based in Kuwait. Scanned 507 GitHub users and 1,576 repositories via the GitHub API.
+A directory of **260 open-source projects** by **170 developers** based in Kuwait. Scanned 507 GitHub users and 1,576 repositories via the GitHub API.
 
 🔗 **Browse:** [https://siteq8.github.io/KW-OS](https://siteq8.github.io/KW-OS)
 
@@ -36,7 +36,6 @@ Projects with the most GitHub stars from Kuwait-based developers:
 | 21 | [**CSGO-Ping-Tester**](https://github.com/Weeeishy/CSGO-Ping-Tester) | @Weeeishy | Batch | Check ping on different CS:GO server regions |
 | 21 | [**WormaCeptor**](https://github.com/azikar24/WormaCeptor) | @azikar24 | Kotlin | Modular Android debugging toolkit & network inspector |
 | 19 | [**old_slash**](https://github.com/msa1618/old_slash) | @msa1618 | C++ | A new, modern shell currently in development |
-| 14 | [**knet**](https://github.com/asciisd/knet) | @asciisd | PHP | KNET payment gateway package for Laravel |
 | 12 | [**539kernel-book**](https://github.com/MaaSTaaR/539kernel-book) | @MaaSTaaR (Mohammed Q. Hussain) | HTML | "A Journey in Creating an Operating System Kernel" book |
 | 10 | [**ics-iot-ot-hardening**](https://github.com/SiteQ8/ics-iot-ot-hardening) | @SiteQ8 (Ali AlEnezi) | Python | ICS/IoT/OT security hardening (IEC 62443, NIST 800-82) |
 | 8 | [**npmphish**](https://github.com/smokeme/npmphish) | @smokeme (Fawaz Adi) | JavaScript | NPM package phishing detection & research |
@@ -44,7 +43,6 @@ Projects with the most GitHub stars from Kuwait-based developers:
 | 8 | [**Godot 4 Plugins**](https://github.com/q8geek) | @q8geek | C# | Dynamic Pool, 3D LineRenderer, 3D Trail for Godot 4 |
 | 7 | [**garga (قرقة)**](https://github.com/hashemi/garga) | @hashemi (Ahmad Alhashemi) | Swift | The first Kuwaiti programming language |
 | 7 | [**Caddy-easy-geofence**](https://github.com/smokeme/Caddy-easy-geofence) | @smokeme (Fawaz Adi) | Docker | Easy geofencing module for Caddy web server |
-| 7 | [**hesabe_flutter_kit**](https://github.com/nilevars/hesabe_flutter_kit) | @nilevars | Dart | Flutter package for Hesabe Payment Company |
 | 6 | [**pyipay**](https://github.com/burhan/pyipay) | @burhan (Burhan Khalid) | Python | Python interface for FSS iPay terminal integration |
 | 5 | [**InjectMyServerlessEvent**](https://github.com/Voulnet/InjectMyServerlessEvent) | @Voulnet | Python | AWS Lambda serverless event injection sample |
 | 5 | [**KU Schedule Convertor**](https://github.com/Cyberistic/Kuwait-University-Schedule-Convertor) | @Cyberistic | TypeScript | Kuwait University class schedule converter |
@@ -77,12 +75,12 @@ Projects with the most GitHub stars from Kuwait-based developers:
 | 🤖 **Data Science & AI** | 52 | Machine learning, Jupyter notebooks, NLP, classification |
 | 💡 **Other** | 50 | Misc tools, configs, portfolios, utilities |
 | 📱 **Mobile Development** | 35 | Flutter, Swift, Kotlin, React Native apps |
-| 💳 **FinTech & Payments** | 32 | KNET, Boursa Kuwait, Hesabe, iPay integrations |
-| 🌐 **Web Development** | 28 | React, Next.js, dashboards, landing pages |
-| 🎓 **Education** | 25 | KU courses, 539kernel, tutorials, books |
+| 💳 **FinTech & Payments** | 26 | Payment gateway, card terminal and stock market integrations |
+| 🌐 **Web Development** | 27 | React, Next.js, dashboards, landing pages |
+| 🎓 **Education** | 23 | KU courses, 539kernel, tutorials, books |
 | 🔐 **Cybersecurity** | 19 | Red team, OSINT, CTF, vulnerability scanning |
 | ⚙️ **Infrastructure** | 9 | Docker, Ansible, ICS/OT, cloud deployment |
-| 📦 **Libraries & SDKs** | 7 | kwtSMS, eSocket.POS, OTP views, packages |
+| 📦 **Libraries & SDKs** | 7 | SMS, point of sale, OTP views, packages |
 | 🎮 **Gaming** | 4 | Godot plugins (pools, trails, renderers) |
 | 🤖 **Bots & Automation** | 3 | WhatsApp, Telegram, automation bots |
 | 🕌 **Islamic Apps** | 2 | Daily Ayah (full Quran), Dua Collection |
@@ -94,10 +92,10 @@ Projects with the most GitHub stars from Kuwait-based developers:
 1. **GitHub API Search**: Found 507 users with `location:Kuwait` and 5+ repos
 2. **Repo Scan**: Fetched top repositories from every user (1,576 total)
 3. **Topic Search**: Repos tagged with `kuwait` topic
-4. **Keyword Search**: "Kuwait", "Kuwaiti", "KNET", "Boursa" in descriptions
+4. **Keyword Search**: "Kuwait", "Kuwaiti", and payment and stock market terms in descriptions
 5. **Filtering**: Removed forks, empty repos, and duplicates
 6. **Auto-categorization**: Classified by language, keywords, and topics
-7. **Result**: 266 meaningful projects from 177 contributors
+7. **Result**: 257 meaningful projects from 170 contributors
 
 ---
 
