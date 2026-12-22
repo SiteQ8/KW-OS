@@ -20,6 +20,9 @@
 @font-face{font-family:Alexandria;font-weight:600;font-display:swap;src:url(about/fonts/alexandria-arabic-600.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
 @font-face{font-family:Alexandria;font-weight:400;font-display:swap;src:url(about/fonts/alexandria-latin-400.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
 @font-face{font-family:Alexandria;font-weight:600;font-display:swap;src:url(about/fonts/alexandria-latin-600.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
+/* A field cuts the letters that hang below its line, so there the same font gets a deeper line. */
+@font-face{font-family:"Alexandria field";font-weight:400;font-display:swap;ascent-override:130%;descent-override:58%;src:url(about/fonts/alexandria-arabic-400.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:"Alexandria field";font-weight:400;font-display:swap;ascent-override:130%;descent-override:58%;src:url(about/fonts/alexandria-latin-400.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
 :root{
   color-scheme:dark;
   --bg:#13261d; --deep:#0d1b14; --line:#2c4a3b; --edge:#4c6f5f;
@@ -41,6 +44,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 var(--fon
 h1,h2,p,ul{margin:0}
 ul{padding:0;list-style:none}
 button,input,select{font:inherit;color:inherit}
+input{font-family:"Alexandria field",var(--font)}
+p{text-wrap:pretty}
 button{cursor:pointer}
 a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.28em}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
@@ -184,9 +189,12 @@ const tally = key => Object.entries(PROJECTS.reduce((m, p) => (m[p[key]] = (m[p[
 let page = 1;
 
 // a description cut by GitHub's search ends at its last whole word
+const cut = d => d.length >= 149 ? !/[.!?)]$/.test(d) : d.length > 100 && d.split('(').length > d.split(')').length;
+// a long name breaks after its own marks and not inside a word
+const name = s => esc(s).replace(/([_.-]|[a-z](?=[A-Z]))(?=.)/g, '$1<wbr>');
 function words(p) {
   if (!p.desc || p.desc.startsWith('Open source project by')) return '<p class="no">No description on GitHub</p>';
-  const d = p.desc.length >= 149 && !/[.!?)]$/.test(p.desc) ? p.desc.replace(/\s+\S*$/, '') + '…' : p.desc;
+  const d = cut(p.desc) ? p.desc.replace(/\s+\S*$/, '') + '…' : p.desc;
   return '<p dir="auto">' + esc(d) + '</p>';
 }
 
@@ -201,7 +209,7 @@ function draw() {
   const all = found(), pages = Math.max(1, Math.ceil(all.length / SIZE));
   page = Math.min(page, pages);
   el('count').textContent = all.length === 1 ? '1 project' : all.length + ' projects';
-  el('list').innerHTML = all.slice((page - 1) * SIZE, page * SIZE).map(p => '<li><div><a class="name" href="' + esc(p.url) + '" target="_blank" rel="noopener">' + esc(p.name) +
+  el('list').innerHTML = all.slice((page - 1) * SIZE, page * SIZE).map(p => '<li><div><a class="name" href="' + esc(p.url) + '" target="_blank" rel="noopener">' + name(p.name) +
     '</a><a class="by" href="https://github.com/' + esc(p.author) + '" target="_blank" rel="noopener">' + esc(p.author) + '</a></div>' + words(p) +
     '<small>' + (p.lang !== 'Various' ? '<span>' + esc(p.lang) + '</span>' : '') + (p.stars ? '<span>' + p.stars + (p.stars === 1 ? ' star' : ' stars') + '</span>' : '') + '</small></li>').join('') ||
     '<li class="none">Nothing matches. Try another word or choose all fields.</li>';

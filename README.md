@@ -20,7 +20,7 @@ Open it at [siteq8.github.io/KW-OS](https://siteq8.github.io/KW-OS/).
 1. GitHub's search for accounts with `location:Kuwait` and five repositories or more gave 507 accounts.
 2. The top repositories of each were read, 1,576 in all, with those that carry the `kuwait` topic or name Kuwait in their description.
 3. Forks, empty repositories and duplicates were taken out.
-4. A script gave each project a field from its language, words and topics, and a few were moved by hand.
+4. A script gave each project a field from its language, words and topics, and the ones it misplaced were moved by hand.
 
 A workflow refreshes the star counts every Sunday. The list itself changes only by hand, so a new project appears when someone sends it.
 
@@ -64,7 +64,7 @@ The [About page](https://siteq8.github.io/KW-OS/about/) shows where each of thes
 
 <a href="https://gulfcyber.3li.info/"><img src="docs/about/books-ar.webp" width="360" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
 
-دليل للمشاريع التي نشر مطورون في الكويت شيفرتها على GitHub، لمن يريد أن يتعلم منها أو يعرف من يعمل على ماذا.
+دليل للمشاريع التي نشر مطورون في الكويت شيفرتها على GitHub، لمن يريد أن يتعلم منها أو يعرف ما يعمل عليه كل مطور.
 
 أعدها [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت، ويرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.
 

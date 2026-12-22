@@ -12,6 +12,6 @@ assignees: SiteQ8
 
 **Field** (keep one)
 
-Cybersecurity, Data and AI, Education, Games, Infrastructure, Islamic apps, Libraries, Mobile, Payments and finance, Web, Bots and automation, Other
+Bots and automation, Commerce and finance, Cybersecurity, Data and AI, Education, Games, Infrastructure, Islamic apps, Libraries, Mobile, Web, Other
 
 **Your GitHub name**
