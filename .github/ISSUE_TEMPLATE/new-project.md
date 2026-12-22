@@ -1,33 +1,17 @@
 ---
-name: 📦 Submit Project
-about: Submit a Kuwaiti open-source project to the directory
-title: '[NEW PROJECT] '
+name: Send a project
+about: Add a project to the directory, or correct one that is there
+title: '[PROJECT] '
 labels: submission
 assignees: SiteQ8
 ---
 
-## Project Name
+**Address on GitHub**
 
-## GitHub URL
+**One sentence about what it does**
 
-## Description
-Brief description of what the project does.
+**Field** (keep one)
 
-## Category
-- [ ] Cybersecurity
-- [ ] Compliance & GRC
-- [ ] Islamic Apps
-- [ ] Security Ops
-- [ ] Infrastructure
-- [ ] Community
-- [ ] Data & Finance
-- [ ] Education
+Cybersecurity, Data and AI, Education, Games, Infrastructure, Islamic apps, Libraries, Mobile, Payments and finance, Web, Bots and automation, Other
 
-## Author GitHub
-@username
-
-## Tags (comma-separated)
-e.g. python, security, api
-
-## Language
-e.g. Python, JavaScript, Bash
+**Your GitHub name**
