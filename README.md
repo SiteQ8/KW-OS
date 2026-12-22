@@ -1,119 +1,88 @@
-# KW-OS: Kuwait Open Source Directory
-
+<!-- logo -->
 <p align="center">
-  <a href="https://siteq8.github.io/KW-OS"><img src="https://img.shields.io/badge/🚀-Live_Directory-2563eb?style=flat-square" alt="Live"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/Projects-260-2563eb?style=flat-square" alt="Projects"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/Contributors-170-0891b2?style=flat-square" alt="Contributors"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/Categories-12-7c3aed?style=flat-square" alt="Categories"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/Kuwait%20🇰🇼-Open_Source-ce1126?style=flat-square" alt="Kuwait"/></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-gold?style=flat-square" alt="License"/></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/about/logo-dark.svg">
+    <img src="docs/about/logo.svg" height="84" alt="KW-OS">
+  </picture>
 </p>
+<!-- /logo -->
 
-A directory of **260 open-source projects** by **170 developers** based in Kuwait. Scanned 507 GitHub users and 1,576 repositories via the GitHub API.
+# KW-OS
 
-🔗 **Browse:** [https://siteq8.github.io/KW-OS](https://siteq8.github.io/KW-OS)
+A directory of projects that developers in Kuwait have published on GitHub. It lists 253 projects by 167 people, sorted by field, with their language and star count. You can search it, filter it and open each project where its code is.
 
----
+Open it at [siteq8.github.io/KW-OS](https://siteq8.github.io/KW-OS/).
 
-## Top Kuwait Open Source Projects
+![The directory, with its fields at the side and the projects beside them](docs/about/shot-en.webp)
 
-Projects with the most GitHub stars from Kuwait-based developers:
+## How the list was made
 
-| ⭐ | Project | Author | Language | Description |
-|---|---------|--------|----------|-------------|
-| 234 | [**539kernel**](https://github.com/MaaSTaaR/539kernel) | @MaaSTaaR (Mohammed Q. Hussain) | Assembly | Educational x86 32-bit operating system kernel |
-| 128 | [**CSharp-RunPE**](https://github.com/NYAN-x-CAT/CSharp-RunPE) | @NYAN-x-CAT | C# | Process hollowing, hide processes behind legit ones |
-| 90 | [**scoutarr**](https://github.com/SuFxGIT/scoutarr) | @SuFxGIT | TypeScript | Automate media upgrades in Radarr, Sonarr, Lidarr, Readarr |
-| 60 | [**JS-Downloader**](https://github.com/NYAN-x-CAT/JS-Downloader) | @NYAN-x-CAT | JavaScript | JScript file downloader & executor, security research |
-| 57 | [**notmuch.nvim**](https://github.com/yousefakbar/notmuch.nvim) | @yousefakbar | Lua | Read/write mail offline in Neovim with Notmuch integration |
-| 52 | [**SharpShell**](https://github.com/NYAN-x-CAT/SharpShell) | @NYAN-x-CAT | C# | Shellcode injection into process memory, security research |
-| 41 | [**ansible-havoc**](https://github.com/smokeme/ansible-havoc) | @smokeme (Fawaz Adi) | Shell | Ansible scripts to deploy Havoc C2 with SSL & categorization |
-| 33 | [**asar-backdoor**](https://github.com/smokeme/asar-backdoor) | @smokeme (Fawaz Adi) | JavaScript | Electron ASAR archive backdoor, security research |
-| 25 | [**LSYSFS**](https://github.com/MaaSTaaR/LSYSFS) | @MaaSTaaR (Mohammed Q. Hussain) | C | FUSE-based educational filesystem implementation |
-| 24 | [**whatseerr**](https://github.com/SuFxGIT/whatseerr) | @SuFxGIT | JavaScript | WhatsApp bot for Seerr, search & request media |
-| 22 | [**android-compose-charts**](https://github.com/MahmoudIbrahim3/android-compose-charts) | @MahmoudIbrahim3 | Kotlin | Open source chart library for Android Jetpack Compose |
-| 22 | [**flutter_foundation_models**](https://github.com/dmakwt/flutter_foundation_models_framework) | @dmakwt | Swift | Flutter package for Apple's Foundation Models framework |
-| 21 | [**CSGO-Ping-Tester**](https://github.com/Weeeishy/CSGO-Ping-Tester) | @Weeeishy | Batch | Check ping on different CS:GO server regions |
-| 21 | [**WormaCeptor**](https://github.com/azikar24/WormaCeptor) | @azikar24 | Kotlin | Modular Android debugging toolkit & network inspector |
-| 19 | [**old_slash**](https://github.com/msa1618/old_slash) | @msa1618 | C++ | A new, modern shell currently in development |
-| 12 | [**539kernel-book**](https://github.com/MaaSTaaR/539kernel-book) | @MaaSTaaR (Mohammed Q. Hussain) | HTML | "A Journey in Creating an Operating System Kernel" book |
-| 10 | [**ics-iot-ot-hardening**](https://github.com/SiteQ8/ics-iot-ot-hardening) | @SiteQ8 (Ali AlEnezi) | Python | ICS/IoT/OT security hardening (IEC 62443, NIST 800-82) |
-| 8 | [**npmphish**](https://github.com/smokeme/npmphish) | @smokeme (Fawaz Adi) | JavaScript | NPM package phishing detection & research |
-| 8 | [**PrettyPi**](https://github.com/MaaSTaaR/PrettyPi) | @MaaSTaaR (Mohammed Q. Hussain) | JavaScript | Beautiful TODO list for Raspberry Pi |
-| 8 | [**Godot 4 Plugins**](https://github.com/q8geek) | @q8geek | C# | Dynamic Pool, 3D LineRenderer, 3D Trail for Godot 4 |
-| 7 | [**garga (قرقة)**](https://github.com/hashemi/garga) | @hashemi (Ahmad Alhashemi) | Swift | The first Kuwaiti programming language |
-| 7 | [**Caddy-easy-geofence**](https://github.com/smokeme/Caddy-easy-geofence) | @smokeme (Fawaz Adi) | Docker | Easy geofencing module for Caddy web server |
-| 6 | [**pyipay**](https://github.com/burhan/pyipay) | @burhan (Burhan Khalid) | Python | Python interface for FSS iPay terminal integration |
-| 5 | [**InjectMyServerlessEvent**](https://github.com/Voulnet/InjectMyServerlessEvent) | @Voulnet | Python | AWS Lambda serverless event injection sample |
-| 5 | [**KU Schedule Convertor**](https://github.com/Cyberistic/Kuwait-University-Schedule-Convertor) | @Cyberistic | TypeScript | Kuwait University class schedule converter |
-| 5 | [**CS126 Python**](https://github.com/csdeptku/CS126-Python) | @csdeptku | Python | Kuwait University CS Department Python course |
-| 5 | [**o (Obsidian CLI)**](https://github.com/yousefakbar/o) | @yousefakbar | Go | CLI wrapper for Obsidian note-taking |
+1. GitHub's search for accounts with `location:Kuwait` and five repositories or more gave 507 accounts.
+2. The top repositories of each were read, 1,576 in all, with those that carry the `kuwait` topic or name Kuwait in their description.
+3. Forks, empty repositories and duplicates were taken out.
+4. A script gave each project a field from its language, words and topics, and a few were moved by hand.
 
----
+A workflow refreshes the star counts every Sunday. The list itself changes only by hand, so a new project appears when someone sends it.
 
-## Notable Kuwait Developers
+The location is what people wrote in their own profile. The list says that a developer is in Kuwait, and nothing about nationality.
 
-| Developer | Followers | Focus | Top Project |
-|-----------|-----------|-------|-------------|
-| [@MaaSTaaR](https://github.com/MaaSTaaR) (Mohammed Q. Hussain) | 70 | OS Kernels, Systems Programming | 539kernel (★234) |
-| [@smokeme](https://github.com/smokeme) (Fawaz Adi) | 147 | Cybersecurity Research, Red Team | ansible-havoc (★41) |
-| [@NYAN-x-CAT](https://github.com/NYAN-x-CAT) |: | Security Research, C# | CSharp-RunPE (★128) |
-| [@SuFxGIT](https://github.com/SuFxGIT) |: | Automation, TypeScript | scoutarr (★90) |
-| [@yousefakbar](https://github.com/yousefakbar) |: | Neovim, Go, CLI tools | notmuch.nvim (★57) |
-| [@hashemi](https://github.com/hashemi) (Ahmad Alhashemi) |: | Swift, Languages | garga, 1st KW lang (★7) |
-| [@SiteQ8](https://github.com/SiteQ8) (Ali AlEnezi) |: | Cybersecurity, Compliance, GRC | 30+ security tools |
-| [@halacoded](https://github.com/halacoded) (Hala Almutairi) |: | IoT, University Projects | Khutwa (★3) |
-| [@CITRA-kw](https://github.com/CITRA-kw) |: | Government, Telecom | NeighbourhoodWatch (★2) |
-| [@kuwaitdevs](https://github.com/kuwaitdevs) |: | Community | Kuwait Developers hub |
+## Send a project
 
----
+Open an issue with the [project form](https://github.com/SiteQ8/KW-OS/issues/new?template=new-project.md). Give the address of the repository, one sentence about it and its field. Use the same form to correct an entry or to ask for yours to be taken out.
 
-## Categories
+## The files
 
-| Category | Projects | Description |
-|----------|----------|-------------|
-| 🤖 **Data Science & AI** | 52 | Machine learning, Jupyter notebooks, NLP, classification |
-| 💡 **Other** | 50 | Misc tools, configs, portfolios, utilities |
-| 📱 **Mobile Development** | 35 | Flutter, Swift, Kotlin, React Native apps |
-| 💳 **FinTech & Payments** | 26 | Payment gateway, card terminal and stock market integrations |
-| 🌐 **Web Development** | 27 | React, Next.js, dashboards, landing pages |
-| 🎓 **Education** | 23 | KU courses, 539kernel, tutorials, books |
-| 🔐 **Cybersecurity** | 19 | Red team, OSINT, CTF, vulnerability scanning |
-| ⚙️ **Infrastructure** | 9 | Docker, Ansible, ICS/OT, cloud deployment |
-| 📦 **Libraries & SDKs** | 7 | SMS, point of sale, OTP views, packages |
-| 🎮 **Gaming** | 4 | Godot plugins (pools, trails, renderers) |
-| 🤖 **Bots & Automation** | 3 | WhatsApp, Telegram, automation bots |
-| 🕌 **Islamic Apps** | 2 | Daily Ayah (full Quran), Dua Collection |
+| File | What it holds |
+| --- | --- |
+| `docs/index.html` | The page, with its style and script |
+| `docs/projects.js` | The projects and the names of the fields |
 
----
+The page needs no build. Serve `docs/` with any web server, or open `docs/index.html` from a local copy.
 
-## How This Directory Was Built
+The workflow reads `projects.js` and writes it again, so keep its shape: the comment lines, then `CAT_LABELS`, then `PROJECTS` as one JSON array.
 
-1. **GitHub API Search**: Found 507 users with `location:Kuwait` and 5+ repos
-2. **Repo Scan**: Fetched top repositories from every user (1,576 total)
-3. **Topic Search**: Repos tagged with `kuwait` topic
-4. **Keyword Search**: "Kuwait", "Kuwaiti", and payment and stock market terms in descriptions
-5. **Filtering**: Removed forks, empty repos, and duplicates
-6. **Auto-categorization**: Classified by language, keywords, and topics
-7. **Result**: 257 meaningful projects from 170 contributors
+<!-- about -->
+## The author and the book
 
----
+<a href="https://cyberingulf.3li.info/"><img src="docs/about/books-en.webp" width="360" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
 
-## Submit Your Project
+KW-OS is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
 
-Are you a Kuwaiti developer with an open-source project?
+Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). When an edition is prepared, the local examples in the chapter on people come from here, because a reader can open each project and read its code. It adds:
 
-**[Submit via GitHub Issue →](https://github.com/SiteQ8/KW-OS/issues/new?title=[NEW+PROJECT]&body=Project+Name:%0AGitHub+URL:%0ADescription:%0ACategory:)**
+- The payment and shop code that developers here write, good material for exercises in code review (chapter 9, Application Security and Open Banking)
+- Local projects whose code a student can read before publishing a first one (chapter 21, People, Culture and Workforce)
+- How the projects divide by field and language, which shows the skills in the country and the gaps (chapter 21, People, Culture and Workforce)
 
----
+The [About page](https://siteq8.github.io/KW-OS/about/) shows where each of these lands in the book.
 
-## License
+<br clear="both">
 
-MIT, see [LICENSE](LICENSE).
+<div dir="rtl">
 
----
+## عن الأداة والكتاب
 
-<p align="center">
-  <sub>🇰🇼 Open source. Open community. Open Kuwait.</sub><br>
-  <sub>Curated by <a href="https://github.com/SiteQ8">@SiteQ8</a>, Ali AlEnezi</sub>
-</p>
+<a href="https://gulfcyber.3li.info/"><img src="docs/about/books-ar.webp" width="360" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
+
+دليل للمشاريع التي نشر مطورون في الكويت شيفرتها على GitHub، لمن يريد أن يتعلم منها أو يعرف من يعمل على ماذا.
+
+أعدها [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت، ويرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.
+
+تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
+
+عند إعداد كل طبعة تؤخذ الأمثلة المحلية في فصل المسيرة المهنية من هنا، لأن القارئ يستطيع أن يفتح كل مشروع منها ويقرأ شيفرته.
+
+- شيفرة الدفع والمتاجر التي يكتبها المطورون هنا، وهي مادة جيدة لتمارين مراجعة الشيفرة (الفصل 9، أمن التطبيقات والتطوير الآمن)
+- مشاريع محلية يقرأ الطالب شيفرتها قبل أن ينشر مشروعه الأول (الفصل 19، المسيرة المهنية في أمن المعلومات)
+- توزيع المشاريع على المجالات واللغات، ومنه تظهر المهارات الموجودة في البلد وما ينقصها (الفصل 19، المسيرة المهنية في أمن المعلومات)
+
+في [صفحة عن الأداة](https://siteq8.github.io/KW-OS/about/ar/) موضع كل إضافة من فصول الكتاب.
+
+<br clear="both">
+
+</div>
+<!-- /about -->
+
+## Licence
+
+MIT for the directory. Each project carries its own licence.
