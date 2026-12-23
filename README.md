@@ -1,19 +1,14 @@
-<!-- logo -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/about/logo-dark.svg">
-    <img src="docs/about/logo.svg" height="84" alt="KW-OS">
-  </picture>
-</p>
-<!-- /logo -->
+# <img src="docs/about/mark.svg" width="36" height="36" alt="" align="center"> KW-OS
 
-# KW-OS
+<!-- film -->
+![Ten seconds of KW-OS: a reader types weather and two weather apps are left of 253 projects, one in Dart and one in Swift, then picks Swift from the list of languages and sees the ten projects written in it](docs/about/flow.gif)
+
+What developers in Kuwait publish on GitHub.
+
+**[Open it](https://siteq8.github.io/KW-OS/)** | [How it works](https://siteq8.github.io/KW-OS/about/) | [بالعربية](#بالعربية)
+<!-- /film -->
 
 A directory of projects that developers in Kuwait have published on GitHub. It lists 253 projects by 167 people, sorted by field, with their language and star count. You can search it, filter it and open each project where its code is.
-
-Open it at [siteq8.github.io/KW-OS](https://siteq8.github.io/KW-OS/).
-
-![The directory, with its fields at the side and the projects beside them](docs/about/shot-en.webp)
 
 ## How the list was made
 
@@ -42,41 +37,31 @@ The page needs no build. Serve `docs/` with any web server, or open `docs/index.
 The workflow reads `projects.js` and writes it again, so keep its shape: the comment lines, then `CAT_LABELS`, then `PROJECTS` as one JSON array.
 
 <!-- about -->
-## The author and the book
+## In my textbook
 
-<a href="https://cyberingulf.3li.info/"><img src="docs/about/books-en.webp" width="360" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
+<a href="https://cyberingulf.3li.info/"><img src="docs/about/books-en.webp" width="280" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
 
-KW-OS is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
+The local examples in the chapter on people, culture and workforce of my textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/), come from this list, because a reader can open each of them and read its code.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). When an edition is prepared, the local examples in the chapter on people come from here, because a reader can open each project and read its code. It adds:
-
-- The payment and shop code that developers here write, good material for exercises in code review (chapter 9, Application Security and Open Banking)
-- Local projects whose code a student can read before publishing a first one (chapter 21, People, Culture and Workforce)
-- How the projects divide by field and language, which shows the skills in the country and the gaps (chapter 21, People, Culture and Workforce)
-
-The [About page](https://siteq8.github.io/KW-OS/about/) shows where each of these lands in the book.
+KW-OS is the work of [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait. [My other tools](https://github.3li.info/)
 
 <br clear="both">
 
 <div dir="rtl">
 
-## عن الأداة والكتاب
+## بالعربية
 
-<a href="https://gulfcyber.3li.info/"><img src="docs/about/books-ar.webp" width="360" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
+<!-- film-ar -->
+ما ينشره المطورون في الكويت على GitHub.
 
-دليل للمشاريع التي نشر مطورون في الكويت شيفرتها على GitHub، لمن يريد أن يتعلم منها أو يعرف ما يعمل عليه كل مطور.
+**[افتحها](https://siteq8.github.io/KW-OS/)** | [شرحها](https://siteq8.github.io/KW-OS/about/ar/)
+<!-- /film-ar -->
 
-الأداة من إعداد [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت، ويرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.
+<a href="https://gulfcyber.3li.info/"><img src="docs/about/books-ar.webp" width="280" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
 
-تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
+الأمثلة المحلية في فصل المسيرة المهنية من كتابي [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/) تأتي من هذه القائمة، لأن القارئ يستطيع أن يفتح كل مشروع منها ويقرأ شيفرته.
 
-عند إعداد كل طبعة تؤخذ الأمثلة المحلية في فصل المسيرة المهنية من هنا، لأن القارئ يستطيع أن يفتح كل مشروع منها ويقرأ شيفرته.
-
-- شيفرة الدفع والمتاجر التي يكتبها المطورون هنا، وهي مادة جيدة لتمارين مراجعة الشيفرة (الفصل 9، أمن التطبيقات والتطوير الآمن)
-- مشاريع محلية يقرأ الطالب شيفرتها قبل أن ينشر مشروعه الأول (الفصل 19، المسيرة المهنية في أمن المعلومات)
-- توزيع المشاريع على المجالات واللغات، ومنه تظهر المهارات الموجودة في البلد وما ينقصها (الفصل 19، المسيرة المهنية في أمن المعلومات)
-
-في [صفحة عن الأداة](https://siteq8.github.io/KW-OS/about/ar/) موضع كل إضافة من فصول الكتاب.
+&rlm;KW-OS من عمل [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات في الكويت، و[هذه بقية أدواتي](https://github.3li.info/ar/).
 
 <br clear="both">
 

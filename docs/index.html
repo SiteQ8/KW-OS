@@ -12,133 +12,141 @@
 <meta property="og:title" content="KW-OS | Code published by developers in Kuwait">
 <meta property="og:description" content="A directory of projects published on GitHub by developers in Kuwait, sorted by field and language.">
 <meta property="og:url" content="https://siteq8.github.io/KW-OS/">
-<meta property="og:image" content="https://siteq8.github.io/KW-OS/about/share.jpg">
+<meta property="og:image" content="https://siteq8.github.io/KW-OS/about/share-en.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <script>try{var t=localStorage.getItem('kwos-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <style>
-@font-face{font-family:Alexandria;font-weight:400;font-display:swap;src:url(about/fonts/alexandria-arabic-400.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
-@font-face{font-family:Alexandria;font-weight:600;font-display:swap;src:url(about/fonts/alexandria-arabic-600.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
-@font-face{font-family:Alexandria;font-weight:400;font-display:swap;src:url(about/fonts/alexandria-latin-400.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
-@font-face{font-family:Alexandria;font-weight:600;font-display:swap;src:url(about/fonts/alexandria-latin-600.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
-/* A field cuts the letters that hang below its line, so there the same font gets a deeper line. */
-@font-face{font-family:"Alexandria field";font-weight:400;font-display:swap;ascent-override:130%;descent-override:58%;src:url(about/fonts/alexandria-arabic-400.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
-@font-face{font-family:"Alexandria field";font-weight:400;font-display:swap;ascent-override:130%;descent-override:58%;src:url(about/fonts/alexandria-latin-400.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
+@font-face{font-family:"IBM Plex Sans Arabic";font-style:normal;font-weight:400;font-display:swap;src:url("about/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2") format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"IBM Plex Sans Arabic";font-style:normal;font-weight:700;font-display:swap;src:url("about/fonts/ibm-plex-sans-arabic-arabic-700-normal.woff2") format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"IBM Plex Serif";font-style:normal;font-weight:600;font-display:swap;src:url("about/fonts/ibm-plex-serif-latin-600-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:400;font-display:swap;src:url("about/fonts/ibm-plex-sans-latin-400-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:600;font-display:swap;src:url("about/fonts/ibm-plex-sans-latin-600-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"IBM Plex Mono";font-style:normal;font-weight:400;font-display:swap;src:url("about/fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+/* A plain list on a dark page: the language in a column of its own, then the project and its author, then the stars. A light page can be chosen. */
 :root{
   color-scheme:dark;
-  --bg:#13261d; --deep:#0d1b14; --line:#2c4a3b; --edge:#4c6f5f;
-  --ink:#f4f8f5; --soft:#b9ccc2; --faint:#98aea3;
-  --accent:#ffcc4d; --on:#1d1500;
-  --font:Alexandria,system-ui,sans-serif;
-  --gap:clamp(18px,4vw,40px);
+  --page:#0f141a; --fill:#18202a; --line:#2d3742; --edge:#6f7d8b;
+  --ink:#e9eef3; --soft:#a8b4c0;
+  --accent:#6cc0ce;
+  --font:"IBM Plex Sans","IBM Plex Sans Arabic",system-ui,sans-serif; --head:"IBM Plex Serif","IBM Plex Sans Arabic",Georgia,serif; --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  --gap:clamp(16px,4vw,48px);
 }
 html[data-theme="light"]{
   color-scheme:light;
-  --bg:#f7f9f5; --deep:#eaf0e8; --line:#d6dfd4; --edge:#9db0a3;
-  --ink:#14251c; --soft:#4a6155; --faint:#5e7468;
-  --accent:#1c5b41; --on:#fff;
+  --page:#ffffff; --fill:#f2f5f7; --line:#d7dde3; --edge:#7f8b97;
+  --ink:#10161c; --soft:#47535f;
+  --accent:#0b6170;
 }
 *{box-sizing:border-box}
 html,body{overflow-x:clip}
-html{background:var(--bg);-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 var(--font);font-variant-numeric:tabular-nums}
+html{background:var(--page);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:400 1.0625rem/1.5 var(--font);font-variant-numeric:tabular-nums}
 h1,h2,p,ul{margin:0}
+h1,h2{font-family:var(--head);font-weight:600}
 ul{padding:0;list-style:none}
 button,input,select{font:inherit;color:inherit}
-input{font-family:"Alexandria field",var(--font)}
 p{text-wrap:pretty}
 button{cursor:pointer}
-a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.28em}
-:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+a{color:var(--ink);text-decoration-thickness:1px;text-underline-offset:.24em}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .w{width:min(1240px,100% - 2*var(--gap));margin-inline:auto}
 
-.top{background:var(--deep);border-bottom:1px solid var(--line)}
-.top .w{display:flex;align-items:center;gap:8px 24px;min-height:76px}
-.top img{display:block;width:42px;height:42px}
-.top b{flex:1;font-size:1.0625rem;font-weight:600}
-.lnk{display:inline-flex;align-items:center;min-height:44px;padding:0;border:0;background:none;color:var(--soft);font-size:.9375rem;text-decoration:none;white-space:nowrap}
-.lnk:hover{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;min-height:44px;padding:4px 18px;border:1px solid var(--accent);border-radius:6px;background:var(--accent);color:var(--on);font-weight:600;font-size:.9375rem;text-decoration:none;white-space:nowrap}
-.btn:hover{background:transparent;color:var(--accent)}
+.top{border-bottom:1px solid var(--line)}
+.top .w{display:flex;align-items:center;gap:0 26px;min-height:62px}
+.word{flex:1;font:600 1.5rem/1 var(--head)}
+.lnk{display:inline-flex;align-items:center;min-height:44px;padding:0;border:0;background:none;color:var(--ink);text-decoration:none;white-space:nowrap}
+.lnk:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.24em}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:6px 20px;border:1px solid var(--ink);background:var(--ink);color:var(--page);font-weight:600;text-decoration:none;white-space:nowrap}
+.btn:hover{background:transparent;color:var(--ink)}
 
-.intro{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px 72px;align-items:end;padding-block:60px 40px}
-h1{font-size:clamp(2.125rem,1.3rem + 2.7vw,3.375rem);line-height:1.16;font-weight:600;letter-spacing:-.02em;text-wrap:balance;overflow-wrap:break-word;min-width:0}
-.intro p{color:var(--soft);font-size:1.0625rem}
+h1{padding-block:38px 24px;font-size:clamp(1.875rem,1.3rem + 2vw,2.75rem);line-height:1.12;letter-spacing:-.012em;text-wrap:balance}
 
-.tools{display:flex;flex-wrap:wrap;gap:12px;padding-bottom:28px;border-bottom:1px solid var(--edge)}
-.find{display:flex;flex:1 1 320px;align-items:center;gap:12px;height:50px;padding-inline:16px;border:1px solid var(--edge);border-radius:6px;background:var(--deep)}
-.find:focus-within{border-color:var(--accent)}
-.find svg{flex:none;color:var(--faint)}
-.find input{flex:1;min-width:0;height:100%;border:0;background:none}
+.tools{display:flex;flex-wrap:wrap;gap:12px}
+.find{display:flex;flex:1 1 320px;align-items:center;gap:12px;height:52px;padding-inline:16px;border:1px solid var(--edge);background:var(--fill)}
+.find:focus-within{outline:2px solid var(--accent);outline-offset:2px}
+.find svg{flex:none;color:var(--soft)}
+.find input{flex:1;min-width:0;height:100%;padding:0;border:0;background:none}
 .find input:focus{outline:none}
-.find input::placeholder{color:var(--faint);opacity:1}
-.tools select{appearance:none;height:50px;max-width:100%;padding:0 40px 0 14px;border:1px solid var(--edge);border-radius:6px;background:var(--deep) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 14 14' fill='none' stroke='%237f958a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2.500 5L7 9.500L11.500 5'/%3E%3C/svg%3E") no-repeat right 14px center;font-size:.9375rem}
+.find input::placeholder{color:var(--soft);opacity:1}
+.tools select{appearance:none;height:52px;max-width:100%;padding:0 42px 0 16px;border:1px solid var(--edge);border-radius:0;background:var(--page) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 14 14' fill='none' stroke='%238895a2' stroke-width='1.8'%3E%3Cpath d='M2 4.500L7 9.500L12 4.500'/%3E%3C/svg%3E") no-repeat right 14px center}
 
-.lay{display:grid;grid-template-columns:230px minmax(0,1fr);gap:56px;align-items:start;padding-block:32px 72px}
-.side h2,.foot-lists h2{font-size:1rem;font-weight:600}
-.side ul{margin-top:10px}
-.side button{display:flex;justify-content:space-between;gap:12px;width:100%;min-height:42px;padding:8px 0;border:0;border-bottom:1px solid var(--line);background:none;color:var(--soft);font-size:.9375rem;text-align:start}
-.side button:hover{color:var(--ink)}
+.lay{display:grid;grid-template-columns:216px minmax(0,1fr);gap:clamp(32px,4.4vw,60px);align-items:start;padding-block:30px 72px}
+.side h2,.foot-lists h2{font-size:1.25rem;line-height:1.3}
+.side ul{margin-top:10px;border-top:1px solid var(--line)}
+.side li{border-bottom:1px solid var(--line)}
+.side button{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;min-height:40px;padding:5px 0;border:0;background:none;text-align:start}
+.side button:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.24em}
 .side button[aria-pressed="true"]{color:var(--accent);font-weight:600}
-.side small{font-size:.875rem;font-weight:400;color:var(--faint)}
-.count{display:flex;justify-content:space-between;gap:16px;padding-bottom:12px;border-bottom:1px solid var(--line);color:var(--soft);font-size:.9375rem}
-.list li{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr) 8.5rem;gap:4px 28px;padding:16px 0;border-bottom:1px solid var(--line)}
+.side small{font-size:1rem;font-weight:400;color:var(--soft)}
+.side button[aria-pressed="true"] small{color:inherit}
+.count{min-height:1.95rem;color:var(--soft)}
+.list{margin-top:10px;border-top:1px solid var(--ink)}
+.list li{display:grid;grid-template-columns:8.75rem minmax(0,1fr) auto;gap:2px 20px;padding-block:13px;border-bottom:1px solid var(--line)}
+.list .lg{font:400 .9375rem/1.7 var(--mono);color:var(--accent);overflow-wrap:anywhere}
 .list a{text-decoration:none}
 .list a:hover{text-decoration:underline;text-decoration-thickness:1px}
-.list .name{color:var(--ink);font-weight:600;overflow-wrap:anywhere}
-.list .by{display:block;width:fit-content;font-size:.875rem;color:var(--faint);overflow-wrap:anywhere}
-.list p{color:var(--soft);font-size:.9375rem;overflow-wrap:anywhere}
-.list p.no{color:var(--faint)}
-.list small{font-size:.875rem;color:var(--faint);text-align:end}
-.list small span{display:block}
-.pages{display:flex;align-items:center;justify-content:center;gap:20px;padding-top:28px;color:var(--soft);font-size:.9375rem}
-.pages button{min-height:44px;padding:4px 18px;border:1px solid var(--edge);border-radius:6px;background:none}
-.pages button:hover:not(:disabled){border-color:var(--accent)}
-.pages button:disabled{color:var(--faint);border-color:var(--line);cursor:default}
-.none{padding:36px 0;color:var(--soft)}
+.list div{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 14px;min-width:0}
+.list .name{font-weight:600;font-size:1.125rem;line-height:1.4;overflow-wrap:anywhere}
+.list .by{color:var(--soft);overflow-wrap:anywhere}
+.list p{grid-column:2/4;max-width:78ch;color:var(--soft);overflow-wrap:anywhere}
+.list .st{color:var(--soft);white-space:nowrap}
+.list .none{display:block;padding-block:28px;color:var(--soft)}
+.pages{display:flex;align-items:center;justify-content:center;gap:22px;padding-top:40px;color:var(--soft)}
+.pages button{min-height:46px;padding:4px 20px;border:1px solid var(--edge);background:none;color:var(--ink)}
+.pages button:hover:not(:disabled){border-color:var(--ink)}
+.pages button:disabled{color:var(--soft);border-color:var(--line);cursor:default}
 
-.foot-lists{background:var(--deep);border-top:1px solid var(--line)}
-.foot-lists .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.1fr);gap:40px 64px;padding-block:48px 52px}
-.foot-lists ul{margin-top:10px}
-.foot-lists li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:.9375rem;color:var(--soft)}
-.foot-lists li a{color:var(--soft);overflow-wrap:anywhere}
-.foot-lists p{margin-top:10px;color:var(--soft);font-size:.9375rem}
+.foot-lists{border-top:1px solid var(--line);background:var(--fill)}
+.foot-lists .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.15fr);gap:44px 72px;padding-block:44px 52px}
+.foot-lists ul{margin-top:10px;border-top:1px solid var(--line)}
+.foot-lists li{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px solid var(--line)}
+.foot-lists li span{color:var(--soft)}
+.foot-lists li a{overflow-wrap:anywhere;text-decoration:none}
+.foot-lists li a:hover{text-decoration:underline;text-decoration-thickness:1px}
+.foot-lists p{margin-top:10px;color:var(--soft)}
 .foot-lists .btn{margin-top:18px}
-.foot .w{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;padding-block:24px 32px;font-size:.9375rem;color:var(--soft)}
-.foot div div{display:flex;flex-wrap:wrap;gap:4px 24px}
-.foot a{color:var(--soft)}
+.foot{border-top:1px solid var(--line)}
+.foot .w{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;padding-block:26px 36px;color:var(--soft)}
+.foot div div{display:flex;flex-wrap:wrap;gap:4px 26px}
 
 @media(max-width:960px){
-  .intro{grid-template-columns:minmax(0,1fr);padding-block:40px 28px}
   .lay{grid-template-columns:minmax(0,1fr)}
   .side{display:none}
   .foot-lists .w{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 }
 @media(max-width:680px){
-  .top .w{gap:8px 16px;min-height:68px}
+  .top .w{gap:0 18px}
+  .word{font-size:1.3125rem}
+  h1{padding-block:26px 18px}
   .find{flex-basis:100%}
   .tools select{flex:1 1 40%;min-width:0}
-  .list li{grid-template-columns:minmax(0,1fr)}
-  .list small{display:flex;gap:16px;text-align:start}
+  .lay{padding-top:20px}
+  .list li{grid-template-columns:minmax(0,1fr) auto;gap:2px 16px}
+  .list .lg{grid-area:1/1}
+  .list .st{grid-area:1/2}
+  .list div,.list p{grid-column:1/-1}
   .foot-lists .w{grid-template-columns:minmax(0,1fr)}
 }
 @media(min-width:961px){.tools #cat{display:none}}
+@media print{
+  html,html[data-theme]{color-scheme:light;--page:#fff;--fill:#fff;--line:#ccc;--ink:#000;--soft:#444;--accent:#0b6170}
+  .top .lnk,.tools,.side,.pages,.btn{display:none}
+  .lay{display:block}
+  .list li{break-inside:avoid}
+}
 </style>
 <link rel="stylesheet" href="about/guide.css">
 </head>
 <body>
 <header class="top"><div class="w">
-  <img src="about/mark.svg" width="42" height="42" alt="">
-  <b>KW-OS</b>
-  <a class="lnk sq-l" href="about/"><span data-l="ar" lang="ar">عن الدليل</span><span data-l="en" lang="en">About</span></a>
+  <b class="word">KW-OS</b>
+  <a class="lnk sq-l" href="about/"><span data-l="ar" lang="ar">كيف يعمل</span><span data-l="en" lang="en">How it works</span></a>
   <button type="button" class="lnk sq-l" data-tour><span data-l="ar" lang="ar">جولة</span><span data-l="en" lang="en">Tour</span></button>
   <button type="button" class="lnk" id="theme">Light</button>
 </div></header>
 
 <main class="w">
-  <div class="intro">
-    <h1>Code published by developers in Kuwait</h1>
-    <p id="lede">Projects that people in Kuwait have put on GitHub, sorted by field. Each one opens there, where you can read how it was made.</p>
-  </div>
+  <h1>What developers in Kuwait publish on GitHub</h1>
   <div class="tools" id="tools">
     <label class="find" for="q">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>
@@ -175,7 +183,7 @@ h1{font-size:clamp(2.125rem,1.3rem + 2.7vw,3.375rem);line-height:1.16;font-weigh
 <footer class="foot"><div class="w">
   <p>The projects belong to their authors.</p>
   <div><div>
-    <a class="sq-l" href="about/"><span data-l="ar" lang="ar">عن الدليل</span><span data-l="en" lang="en">About</span></a>
+    <a class="sq-l" href="about/"><span data-l="ar" lang="ar">كيف يعمل</span><span data-l="en" lang="en">How it works</span></a>
     <a href="https://github.com/SiteQ8/KW-OS">GitHub</a>
   </div></div>
 </div></footer>
@@ -209,9 +217,8 @@ function draw() {
   const all = found(), pages = Math.max(1, Math.ceil(all.length / SIZE));
   page = Math.min(page, pages);
   el('count').textContent = all.length === 1 ? '1 project' : all.length + ' projects';
-  el('list').innerHTML = all.slice((page - 1) * SIZE, page * SIZE).map(p => '<li><div><a class="name" href="' + esc(p.url) + '" target="_blank" rel="noopener">' + name(p.name) +
-    '</a><a class="by" href="https://github.com/' + esc(p.author) + '" target="_blank" rel="noopener">' + esc(p.author) + '</a></div>' + words(p) +
-    '<small>' + (p.lang !== 'Various' ? '<span>' + esc(p.lang) + '</span>' : '') + (p.stars ? '<span>' + p.stars + (p.stars === 1 ? ' star' : ' stars') + '</span>' : '') + '</small></li>').join('') ||
+  el('list').innerHTML = all.slice((page - 1) * SIZE, page * SIZE).map(p => '<li><span class="lg">' + (p.lang !== 'Various' ? esc(p.lang) : '') + '</span><div><a class="name" href="' + esc(p.url) + '" target="_blank" rel="noopener">' + name(p.name) +
+    '</a><a class="by" href="https://github.com/' + esc(p.author) + '" target="_blank" rel="noopener">' + esc(p.author) + '</a></div><span class="st">' + (p.stars ? p.stars + (p.stars === 1 ? ' star' : ' stars') : '') + '</span>' + words(p) + '</li>').join('') ||
     '<li class="none">Nothing matches. Try another word or choose all fields.</li>';
   el('pages').innerHTML = pages < 2 ? '' : '<button type="button" data-go="-1"' + (page === 1 ? ' disabled' : '') + '>Previous</button><span>Page ' + page + ' of ' + pages +
     '</span><button type="button" data-go="1"' + (page === pages ? ' disabled' : '') + '>Next</button>';
@@ -228,7 +235,6 @@ el('cat').innerHTML = '<option value="">All fields</option>' + cats.map(c => '<o
 el('lang').innerHTML = '<option value="">All languages</option>' + langs.map(l => '<option value="' + esc(l[0]) + '">' + esc(l[0]) + ' (' + l[1] + ')</option>').join('');
 el('langs').innerHTML = langs.slice(0, 8).map(l => '<li>' + esc(l[0]) + '<span>' + l[1] + '</span></li>').join('');
 el('people').innerHTML = people.slice(0, 8).map(a => '<li><a href="https://github.com/' + esc(a[0]) + '" target="_blank" rel="noopener">' + esc(a[0]) + '</a><span>' + a[1] + '</span></li>').join('');
-el('lede').textContent = PROJECTS.length + ' projects that ' + people.length + ' people in Kuwait have put on GitHub, sorted by field. Each one opens there, where you can read how it was made.';
 
 el('fields').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { el('cat').value = b.value; again(); } });
 el('q').addEventListener('input', again);
@@ -269,7 +275,7 @@ draw();
       <div class="sq-step" data-at=".find" hidden><h2><span data-l="ar" lang="ar" dir="rtl">البحث</span><span data-l="en" lang="en" dir="ltr">Search</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اكتب اسم مشروع أو شخص أو موضوعا، أو اضغط / من لوحة المفاتيح لتبدأ البحث.</span><span data-l="en" lang="en" dir="ltr">Type a project, a person or a subject. Pressing / on the keyboard also starts a search.</span></p></div>
       <div class="sq-step" data-at="#lang" hidden><h2><span data-l="ar" lang="ar" dir="rtl">اللغة والترتيب</span><span data-l="en" lang="en" dir="ltr">Language and order</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اختر لغة البرمجة، ثم رتب المشاريع بعدد نجومها أو باسمها أو باسم صاحبها.</span><span data-l="en" lang="en" dir="ltr">Choose a programming language, then order the projects by stars, by name or by person.</span></p></div>
       <div class="sq-step" data-at="#side" hidden><h2><span data-l="ar" lang="ar" dir="rtl">المجالات</span><span data-l="en" lang="en" dir="ltr">The fields</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اختر مجالا لتبقى مشاريعه وحدها، والرقم بجانبه عددها.</span><span data-l="en" lang="en" dir="ltr">Choose a field to keep only its projects. The number beside it counts them.</span></p></div>
-      <div class="sq-step" data-at="#list li" hidden><h2><span data-l="ar" lang="ar" dir="rtl">المشروع</span><span data-l="en" lang="en" dir="ltr">A project</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اسم المشروع يأخذك إلى شيفرته، والاسم تحته إلى صفحة صاحبه على GitHub.</span><span data-l="en" lang="en" dir="ltr">The name of a project takes you to its code, and the name below it to its author on GitHub.</span></p></div>
+      <div class="sq-step" data-at="#list li" hidden><h2><span data-l="ar" lang="ar" dir="rtl">المشروع</span><span data-l="en" lang="en" dir="ltr">A project</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اسم المشروع يأخذك إلى شيفرته، والاسم الذي بجانبه إلى صفحة صاحبه على GitHub.</span><span data-l="en" lang="en" dir="ltr">The name of a project takes you to its code, and the name beside it to its author on GitHub.</span></p></div>
       <div class="sq-step" data-at="#add" hidden><h2><span data-l="ar" lang="ar" dir="rtl">أضف مشروعك</span><span data-l="en" lang="en" dir="ltr">Add your project</span></h2><p><span data-l="ar" lang="ar" dir="rtl">إذا كنت في الكويت وشيفرتك على GitHub فأرسل عنوانها وجملة عنها.</span><span data-l="en" lang="en" dir="ltr">If you live in Kuwait and your code is on GitHub, send its address and a sentence about it.</span></p></div>
     </div>
     <div class="sq-go">

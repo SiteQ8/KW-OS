@@ -1,4 +1,7 @@
-Alexandria: Copyright 2022 The Alexandria Project Authors (https://github.com/Gue3bara/Alexandria)
+IBM Plex Mono: Copyright 2017 IBM Corp. All rights reserved.
+IBM Plex Sans Arabic: Copyright 2019 IBM Corp. All rights reserved.
+IBM Plex Sans: Copyright 2019 IBM Corp. All rights reserved.
+IBM Plex Serif: Copyright 2020 IBM Corp. All rights reserved.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
